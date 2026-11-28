@@ -1,13 +1,299 @@
-.container {
-    max-width: 1200px;
-    margin:0 auto;
-    padding: 0 20px;
-    background:red;
+
+/* ----- Reset ----- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-.container > div {
-    float: left;
-    width:50%;
-    height:500px;
-    text-align: center;
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #111111;
+  background-color: #F7F7F7;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 2rem;
+  margin: 0 0 24px;
+}
+
+a {
+  color: #4B00EB;
+}
+
+/* ----- Conteneur centré ----- */
+.conteneur {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 64px 20px;
+}
+
+/* ----- En-tête ----- */
+.entete {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 32px;
+  background-color: #111111;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #FFFFFF;
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  color: #FFFFFF;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.menu a:hover {
+  color: #DDF849;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  min-height: 420px;
+  padding: 40px 20px;
+  background-color: #4B00EB;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 3rem;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.bouton {
+  display: inline-block;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 999px;
+  background-color: #DDF849;
+  color: #111111;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.bouton:hover {
+  transform: scale(1.05);
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.carte {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 16px;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s;
+}
+
+.carte:hover {
+  transform: translateY(-6px);
+}
+
+.carte-contenu {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+}
+
+.carte h3 {
+  margin: 0 0 8px;
+}
+
+.carte p {
+  margin: 0 0 12px;
+  color: #555555;
+}
+
+.carte .prix {
+  margin-top: auto;
+  margin-bottom: 0;
+  color: #4B00EB;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+/* ----- Notre histoire ----- */
+.histoire {
+  background-color: #FFFFFF;
+}
+
+.deux-colonnes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.deux-colonnes img {
+  border-radius: 16px;
+}
+
+/* ----- Tableau des horaires ----- */
+.tableau {
+  width: 100%;
+  max-width: 600px;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+}
+
+.tableau caption {
+  margin-bottom: 12px;
+  color: #555555;
+  text-align: left;
+}
+
+.tableau th,
+.tableau td {
+  padding: 14px 20px;
+  border-bottom: 1px solid #E0E0E0;
+  text-align: left;
+}
+
+.tableau thead th {
+  background-color: #111111;
+  color: #FFFFFF;
+}
+
+/* ----- Formulaire ----- */
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 600px;
+}
+
+.formulaire input,
+.formulaire textarea {
+  margin-bottom: 12px;
+  padding: 12px;
+  border: 2px solid #E0E0E0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.formulaire input:focus,
+.formulaire textarea:focus {
+  border-color: #4B00EB;
+  outline: none;
+}
+
+.formulaire .bouton {
+  align-self: flex-start;
+}
+
+/* ----- Pied de page ----- */
+.pied {
+  padding: 48px 20px 24px;
+  background-color: #111111;
+  color: #FFFFFF;
+}
+
+.pied-grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.pied h3 {
+  margin: 0 0 8px;
+  color: #DDF849;
+}
+
+.pied p {
+  margin: 0;
+}
+
+.pied a {
+  color: #FFFFFF;
+}
+
+.pied .copyright {
+  margin-top: 32px;
+  color: #AAAAAA;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* ----- Responsive : écrans de moins de 768px ----- */
+@media (max-width: 768px) {
+  .entete {
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px 20px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .hero h1 {
+    font-size: 2.25rem;
+  }
+
+  .deux-colonnes,
+  .pied-grille {
+    grid-template-columns: 1fr;
+  }
 }

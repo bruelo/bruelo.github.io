@@ -1,16 +1,127 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="fr">
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="La Fournée, boulangerie artisanale à Orléans : pains au levain, viennoiseries et pâtisseries faites maison chaque matin.">
+    <title>La Fournée – Boulangerie artisanale à Orléans</title>
     <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-    <div class="container">
-        <div>salut</div>
-        <div>salut 2</div>
-    </div>
-    <div style="clear: both;"></div>
-</body>
+  </head>
+  <body>
+    <!-- Site d'exemple : la boulangerie, l'adresse et les coordonnées sont fictives -->
+
+    <header class="entete">
+      <a href="#accueil" class="logo">
+        <img src="img/logo.png" alt="" width="48" height="48">
+        <span>La Fournée</span>
+      </a>
+      <nav>
+        <ul class="menu">
+          <li><a href="#produits">Nos produits</a></li>
+          <li><a href="#histoire">Notre histoire</a></li>
+          <li><a href="#horaires">Horaires</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil">
+        <h1>Le bon pain, tous les matins</h1>
+        <p>Boulangerie artisanale au cœur d'Orléans depuis 2012. Tout est pétri et cuit sur place.</p>
+        <a href="#produits" class="bouton">Découvrir nos produits</a>
+      </section>
+
+      <section class="conteneur" id="produits">
+        <h2>Nos produits</h2>
+        <div class="grille">
+          <article class="carte">
+            <img src="img/baguette.jpg" alt="Une baguette dorée aux grignes bien ouvertes" width="600" height="400">
+            <div class="carte-contenu">
+              <h3>La baguette tradition</h3>
+              <p>Farine française, levain naturel et 24 heures de fermentation.</p>
+              <p class="prix">1,30 €</p>
+            </div>
+          </article>
+          <article class="carte">
+            <img src="img/croissant.jpg" alt="Un croissant au beurre en forme de lune" width="600" height="400">
+            <div class="carte-contenu">
+              <h3>Le croissant pur beurre</h3>
+              <p>Feuilleté à la main avec un beurre AOP, croustillant dehors, fondant dedans.</p>
+              <p class="prix">1,20 €</p>
+            </div>
+          </article>
+          <article class="carte">
+            <img src="img/tarte.jpg" alt="Une tarte aux fraises vue de dessus" width="600" height="400">
+            <div class="carte-contenu">
+              <h3>La tarte de saison</h3>
+              <p>Fruits du marché et pâte sablée maison. Elle change chaque semaine.</p>
+              <p class="prix">3,50 € la part</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="histoire" id="histoire">
+        <div class="conteneur deux-colonnes">
+          <img src="img/boutique.jpg" alt="La façade de la boulangerie La Fournée, avec sa vitrine éclairée" width="800" height="600">
+          <div>
+            <h2>Notre histoire</h2>
+            <p>Tout a commencé en 2012, avec un four, deux boulangers et une obsession : <strong>retrouver le goût du vrai pain</strong>.</p>
+            <p>Aujourd'hui, notre équipe de huit personnes prépare chaque jour plus de 600 baguettes, avec des farines venues de moulins du Loiret.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="conteneur" id="horaires">
+        <h2>Horaires</h2>
+        <table class="tableau">
+          <caption>Horaires d'ouverture de la boulangerie</caption>
+          <thead>
+            <tr><th scope="col">Jours</th><th scope="col">Horaires</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Mardi – vendredi</th><td>7h – 19h30</td></tr>
+            <tr><th scope="row">Samedi</th><td>7h – 20h</td></tr>
+            <tr><th scope="row">Dimanche</th><td>7h – 13h</td></tr>
+            <tr><th scope="row">Lundi</th><td>Fermé</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="conteneur" id="contact">
+        <h2>Contact</h2>
+        <form class="formulaire" action="#" method="post">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" required>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="bouton">Envoyer</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="pied">
+      <div class="pied-grille">
+        <div>
+          <h3>Adresse</h3>
+          <p>12 rue Imaginaire<br>45000 Orléans</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p><a href="tel:+33200000000">02 00 00 00 00</a><br><a href="mailto:bonjour@la-fournee.exemple">bonjour@la-fournee.exemple</a></p>
+        </div>
+        <div>
+          <h3>Suivez-nous</h3>
+          <p>Instagram · Facebook</p>
+        </div>
+      </div>
+      <p class="copyright">© 2026 La Fournée · Site d'exemple réalisé pour Coda Orléans</p>
+    </footer>
+  </body>
 </html>
